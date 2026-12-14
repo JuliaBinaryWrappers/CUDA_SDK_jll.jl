@@ -1,26 +1,26 @@
 [[CUDA_SDK]]
 arch = "x86_64"
-git-tree-sha1 = "1d62fee18262baac1b3a748d789b9222ee6af685"
+git-tree-sha1 = "02ba50f06ec5a0683166054d3ae02300163ea5f4"
 libc = "glibc"
 os = "linux"
 
     [[CUDA_SDK.download]]
-    sha256 = "26afe57520c3cb9b484737e5914a75969e57e3f1b2e40cf77ee9c5dc16c765dc"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_jll.jl/releases/download/CUDA_SDK-v13.5.0+0/CUDA_SDK.v13.5.0.x86_64-linux-gnu.tar.xz"
+    sha256 = "a711ac37adc8adde18aef13c89265d725e598d609009cea7e0f9715949c22f37"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_jll.jl/releases/download/CUDA_SDK-v13.5.1+0/CUDA_SDK.v13.5.1.x86_64-linux-gnu.tar.xz"
 [[CUDA_SDK]]
 arch = "aarch64"
-git-tree-sha1 = "2e316e37e55823b0c54fecd57956669a2cfab3b4"
+git-tree-sha1 = "f466a23f87061e313a5f0cad746fb73f555ebb81"
 libc = "glibc"
 os = "linux"
 
     [[CUDA_SDK.download]]
-    sha256 = "487861d49c8bf191a6b51ea9b34dc8bf76cee16f28e72aee53fcbe40a7c6f4b3"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_jll.jl/releases/download/CUDA_SDK-v13.5.0+0/CUDA_SDK.v13.5.0.aarch64-linux-gnu.tar.xz"
+    sha256 = "e09517a83a572bc2da4e971f02f226a268444a986598133fa09a42e9e2f7e058"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_jll.jl/releases/download/CUDA_SDK-v13.5.1+0/CUDA_SDK.v13.5.1.aarch64-linux-gnu.tar.xz"
 [[CUDA_SDK]]
 arch = "x86_64"
-git-tree-sha1 = "f564877d9d6030d56b31a3bab7a74c1eddb751ef"
+git-tree-sha1 = "d8586cc151072d287c2c1fbc154f3e370c2f5aef"
 os = "windows"
 
     [[CUDA_SDK.download]]
-    sha256 = "c0402cc085cd2a93781ff20eecb132c6bc9587c8d5eddbb9cb20e74353d66005"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_jll.jl/releases/download/CUDA_SDK-v13.5.0+0/CUDA_SDK.v13.5.0.x86_64-w64-mingw32.tar.xz"
+    sha256 = "b1ac82ec276403d77d015dd3541f54139568756cf1b35161005786f3633cb95c"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_jll.jl/releases/download/CUDA_SDK-v13.5.1+0/CUDA_SDK.v13.5.1.x86_64-w64-mingw32.tar.xz"
